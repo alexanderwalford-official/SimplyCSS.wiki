@@ -45,7 +45,7 @@ As for the custom classes, you will need to enter one of the following into the 
 * nav-li
 ```html
 <div class="nav-li">
-<h2>Dark Navbar</h2>
+<h2>Light Navbar</h2>
 <a class="selected" href="">Home</a> | <a href="">About</a> | <a href="">Contact</a> | <a href="">More</a>
 <br>
 </div>
