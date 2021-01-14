@@ -72,12 +72,12 @@ Default heading tags have been modified to the Arial font family however, there 
 * text_yoursize
   * Range: 25, 50, 75, 100, 150, 200, 250, 300, 350, 400, 450, 500
 ```html
-<p class="text_500">SimplyCSS</p>
+<p class="text_500">SimplyCSS Huge</p>
 ```
 ```html
-<p class="text_300">SimplyCSS</p>
+<p class="text_300">SimplyCSS Heading</p>
 ```
 ```html
-<p class="text_25">SimplyCSS</p>
+<p class="text_25">SimplyCSS Tiny</p>
 ```
 
