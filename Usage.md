@@ -17,6 +17,11 @@ As for the custom classes, you will need to enter one of the following into the 
 
 ### Notifications:
 * notif_norm
+```html
+<div class="notif_norm">
+<p>A normal, non threatening notification.</p>
+</div>
+```
 * notif_cor
 * notif_warn
 * notif_danger
