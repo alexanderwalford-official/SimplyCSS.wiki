@@ -4,17 +4,17 @@ All HTML tags have a custom CSS style, so simply start with your basic tags to s
 ### Custom Classes
 As for the custom classes, you will need to enter one of the following into the ```html class=""``` property of your element. 
 
-Buttons:
+#### Buttons:
 btn_yourcolour
 btn_empt_yourcolour
 
-Notifications:
+#### Notifications:
 notif_norm
 notif_cor
 notif_warn
 notif_danger
 
-Navigation:
+####Navigation:
 nav-li
 ```html
 <div class="nav-li">
