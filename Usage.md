@@ -23,8 +23,23 @@ As for the custom classes, you will need to enter one of the following into the 
 </div>
 ```
 * notif_cor
+```html
+<div class="notif_cor">
+<p>Correct notification / success.</p>
+</div>
+```
 * notif_warn
+```html
+<div class="notif_warn">
+<p>An abnormal, somewhat threatening notification.</p>
+</div>
+```
 * notif_danger
+```html
+<div class="notif_danger">
+<p>A threatening notification.</p>
+</div>
+```
 
 ### Navigation:
 * nav-li
