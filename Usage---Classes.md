@@ -67,6 +67,11 @@ Normal image tags have been made repsonsive, however there are other classes ava
 <img src="" class="image_large" alt="">
 ```
 
-
-
+### Large Text / Headings
+Default heading tags have been modified to the Arial font family however, there are some large options available:
+* text_yoursize
+ * Range: 25 - 500
+```html
+<p class="text_300">SimplyCSS</p>
+```
 
