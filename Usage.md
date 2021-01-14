@@ -5,17 +5,17 @@ All HTML tags have a custom CSS style, so simply start with your basic tags to s
 As for the custom classes, you will need to enter one of the following into the ```html class=""``` property of your element. 
 
 ### Buttons:
-btn_yourcolour
-btn_empt_yourcolour
+* btn_yourcolour
+* btn_empt_yourcolour
 
 ### Notifications:
-notif_norm
-notif_cor
-notif_warn
-notif_danger
+* notif_norm
+* notif_cor
+* notif_warn
+* notif_danger
 
 ### Navigation:
-nav-li
+* nav-li
 ```html
 <div class="nav-li">
 <h2>Dark Navbar</h2>
@@ -24,8 +24,7 @@ nav-li
 </div>
 ```
 
-
-nav-drk
+* nav-drk
 ```html
 <div class="nav-drk">
 <h2>Dark Navbar</h2>
