@@ -60,5 +60,13 @@ As for the custom classes, you will need to enter one of the following into the 
 </div>
 ```
 
+### Images
+Normal image tags have been made repsonsive, however there are other classes availible: 
+* image_large
+```html
+<img src="" class="image_large" alt="">
+```
+
+
 
 
