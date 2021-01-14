@@ -68,7 +68,7 @@ Normal image tags have been made repsonsive, however there are other classes ava
 ```
 
 ### % Text / Headings
-Default heading tags have been modified to the Arial font family however, there are some large options available:
+Default heading tags have been modified to the Arial font family however, there are options available for scaling your text based on %:
 * text_yoursize
   * Range: 25 - 500
 ```html
