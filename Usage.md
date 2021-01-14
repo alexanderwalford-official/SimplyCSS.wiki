@@ -6,7 +6,14 @@ As for the custom classes, you will need to enter one of the following into the 
 
 ### Buttons:
 * btn_yourcolour
+```html
+<button class="btn_purple">I'm a purple button!</button>
+```
+
 * btn_empt_yourcolour
+```html
+<button class="btn_empt_purple">I'm a purple button!</button>
+```
 
 ### Notifications:
 * notif_norm
