@@ -70,7 +70,7 @@ Normal image tags have been made repsonsive, however there are other classes ava
 ### % Text / Headings
 Default heading tags have been modified to the Arial font family however, there are options available for scaling your text based on %:
 * text_yoursize
-  * Range: 25 - 500
+  * Range: 25, 50, 75, 100, 150, 200, 250, 300, 350, 400, 450, 500
 ```html
 <p class="text_500">SimplyCSS</p>
 ```
