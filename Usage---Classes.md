@@ -82,6 +82,7 @@ Default heading tags have been modified to the Arial font family however, there 
 ```
 
 ### Padded Containers
+Container sizes are supported from 10px and 50px. (for example, container_pad10 or container_pad30)
 ```html
 <div class="container_pad40">
 </div>
