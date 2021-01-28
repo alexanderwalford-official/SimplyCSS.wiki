@@ -81,3 +81,8 @@ Default heading tags have been modified to the Arial font family however, there 
 <p class="text_25">SimplyCSS Tiny</p>
 ```
 
+### Padded Containers
+```html
+<div class="container_pad40">
+</div>
+```
